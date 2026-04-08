@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "493765735482",
+    "project_id": "revbid-8f903",
+    "storage_bucket": "revbid-8f903.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:493765735482:android:dab8e6b055087689cbb103",
+        "android_client_info": {
+          "package_name": "com.example.revbid"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqNydmvzK_1z1o-tIAgPMSyF7xg1Y72O8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:493765735482:android:f0c694ff2032da3fcbb103",
+        "android_client_info": {
+          "package_name": "com.revbid.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqNydmvzK_1z1o-tIAgPMSyF7xg1Y72O8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
